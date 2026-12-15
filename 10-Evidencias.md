@@ -13,6 +13,8 @@ Despliegue real en **dev** (`us-east-1`) el 15-12-2026. Capturas en alta resoluc
 | Drift | ✅ 2 discrepancias detectadas y corregidas; plan final sin cambios |
 | `plan` de qa / staging / prod | ✅ 41 / 41 / 57 recursos, sin errores |
 | Salvaguardas | ✅ Región, política de prod y workspace rechazados correctamente |
+| Status de Terraform | ✅ 44 recursos en el estado; 35 en AWS con `GestionadoPor=Terraform` |
+| `destroy` | ✅ `44 destroyed`; estado vacío y 0 recursos en AWS |
 
 ## Status del despliegue con Terraform
 
@@ -57,6 +59,12 @@ Evidencia consolidada generada con `scripts/07-status.ps1 -Ambiente dev`:
 ### Portal web y API por los ALB
 ![](https://raw.githubusercontent.com/ayra-serv/Infra_cod_I_Eva_Tranv_Albert_Ruiz/main/capturas/dev/08a_portal_web_alb.png)
 ![](https://raw.githubusercontent.com/ayra-serv/Infra_cod_I_Eva_Tranv_Albert_Ruiz/main/capturas/dev/08b_api_backend_alb.png)
+
+### Cierre del ciclo de vida: `terraform destroy`
+![](https://raw.githubusercontent.com/ayra-serv/Infra_cod_I_Eva_Tranv_Albert_Ruiz/main/capturas/dev/10a_terraform_destroy.png)
+
+### Verificación posterior al destroy
+![](https://raw.githubusercontent.com/ayra-serv/Infra_cod_I_Eva_Tranv_Albert_Ruiz/main/capturas/dev/10b_verificacion_post_destroy.png)
 
 ## Consola de AWS
 

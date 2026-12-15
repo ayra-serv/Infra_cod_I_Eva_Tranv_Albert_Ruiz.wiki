@@ -8,7 +8,7 @@ Wiki del proyecto Terraform que despliega una plataforma web de tres capas en **
 | **Asignatura** | AUY1103 — Infraestructura como Código I (Duoc UC) |
 | **Evaluación** | Evaluación Final Transversal, ejecución práctica (40%) |
 | **Tecnologías** | Terraform ≥ 1.10 · AWS provider 6.x · AWS CLI v2 · PowerShell |
-| **Estado** | ✅ Desplegado y verificado en `dev` (15-12-2026): 44 recursos en el estado, `plan` sin cambios y 35 recursos en AWS con la etiqueta `GestionadoPor=Terraform` ([status](10-Evidencias#status-del-despliegue-con-terraform)) |
+| **Estado** | ✅ Ciclo de vida completo en `dev` (15-12-2026): desplegado (44 recursos), verificado (`plan` sin cambios y 35 recursos en AWS con `GestionadoPor=Terraform`) y destruido (`44 destroyed`). Ver [Evidencias](10-Evidencias) |
 
 ![Portal web desplegado](https://raw.githubusercontent.com/ayra-serv/Infra_cod_I_Eva_Tranv_Albert_Ruiz/main/capturas/dev/08a_portal_web_alb.png)
 

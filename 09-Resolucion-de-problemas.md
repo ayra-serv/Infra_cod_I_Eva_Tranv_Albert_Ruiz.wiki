@@ -15,6 +15,7 @@ Incidencias reales encontradas durante el proyecto y cómo se resolvieron. El de
 | 9 | El portal mostraba "Evaluación Parcial N° 3" | Plantilla heredada | Plantilla actualizada con región y tipo de instancia desde las variables |
 | 10 | `04-drift.ps1` fallaba sin una persona presente | `Read-Host` en una sesión no interactiva | Parámetro `-SinPausas` |
 | 11 | Captura del portal: `net::ERR_BLOCKED_BY_CLIENT` | Política local del navegador automatizado | Se descarga el HTML real del ALB y se renderiza localmente |
+| 12 | Línea suelta al inicio de algunas capturas recortadas | En PowerShell, `0..-1` devuelve el primer y el último elemento | Cabecera vacía cuando el inicio es 0; se regeneraron todas las capturas |
 
 ## Errores frecuentes
 
