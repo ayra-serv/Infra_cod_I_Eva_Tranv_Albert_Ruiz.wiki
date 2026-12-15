@@ -18,7 +18,15 @@ Ejecuta en orden: verificación del entorno → backend S3 → `plan` + `apply` 
 | `03-verificar.ps1 -Ambiente X` | Outputs, `state list`, HTTP 200 en los ALB con balanceo, EC2, RDS y objetos nuevos por AWS CLI |
 | `04-drift.ps1 -Ambiente X [-SinPausas]` | Demostración guiada de detección y corrección de drift |
 | `05-destruir.ps1 -Ambiente X [-AutoAprobar]` | `destroy`. En prod, primero levanta `deletion_protection` de forma controlada |
-| `06-capturas.ps1 -Ambiente X` | Capturas PNG a 2× de variables, plan, apply, outputs, state, verificación, drift y portal |
+| `06-capturas.ps1 -Ambiente X` | Capturas PNG a 2× de variables, plan, apply, outputs, state, verificación, drift, status y portal |
+| `07-status.ps1 -Ambiente X` | **Status del despliegue**: versión, backend, workspaces, estado remoto, `state list`, `plan` sin cambios, outputs, recursos en AWS etiquetados por Terraform y cronología de comandos |
+
+### Evidencia de que todo se desplegó con Terraform
+
+```powershell
+.\scripts\07-status.ps1 -Ambiente dev
+.\scripts\06-capturas.ps1 -Ambiente dev   # genera capturas/dev/09a y 09b
+```
 
 Toda la salida queda en `evidencias/`. Esa carpeta no se sube al repositorio porque contiene ARNs e IDs de la cuenta.
 

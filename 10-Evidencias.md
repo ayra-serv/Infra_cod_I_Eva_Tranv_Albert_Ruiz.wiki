@@ -14,6 +14,22 @@ Despliegue real en **dev** (`us-east-1`) el 15-12-2026. Capturas en alta resoluc
 | `plan` de qa / staging / prod | ✅ 41 / 41 / 57 recursos, sin errores |
 | Salvaguardas | ✅ Región, política de prod y workspace rechazados correctamente |
 
+## Status del despliegue con Terraform
+
+Evidencia consolidada generada con `scripts/07-status.ps1 -Ambiente dev`:
+- `terraform version`, el backend S3, los workspaces y el estado remoto (`serial 9`, 44 recursos).
+- `terraform state list`: 48 elementos.
+- `terraform plan -detailed-exitcode`: **sin cambios, código 0**.
+- `terraform output`.
+- **35 recursos en AWS con la etiqueta `GestionadoPor=Terraform`**.
+- La cronología real de los comandos ejecutados.
+
+### Estado de Terraform
+![](https://raw.githubusercontent.com/ayra-serv/Infra_cod_I_Eva_Tranv_Albert_Ruiz/main/capturas/dev/09a_status_terraform.png)
+
+### Recursos en AWS gestionados por Terraform y cronología de comandos
+![](https://raw.githubusercontent.com/ayra-serv/Infra_cod_I_Eva_Tranv_Albert_Ruiz/main/capturas/dev/09b_status_recursos_aws.png)
+
 ## Terraform
 
 ### Variables (`env/dev.tfvars`)
